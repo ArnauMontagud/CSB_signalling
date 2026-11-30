@@ -34,9 +34,9 @@ conda activate CSB
 ```
 
 The versions in `environment.yml` are pinned on purpose. If you install the
-packages by hand without the pins you will very likely get a GINsim build in
-which the bioLQM tools (`biolqm.fixpoints` and friends) are missing, and the
-notebook will fail halfway through.
+packages by hand without the pins you will very likely get a newer GINsim with
+a newer Java, and with Java 17 or later the bioLQM tools (`biolqm.fixpoints`
+and friends) are missing from Python, so the notebook fails halfway through.
 
 ## 3. Launch the notebook
 
